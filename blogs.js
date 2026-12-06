@@ -603,7 +603,7 @@ const articles = [
     author: "VyomShikhar",
     time: "10 Min Read",
 
-    image: "slt img.png",
+    image: "Images/slt img.png",
 
     description: "Explore Albert Bandura's Social Learning Theory, the Bobo Doll Experiment, observational learning, social influence, and Rahim Das's timeless philosophy of Sangati to understand how society shapes human behaviour.",
 
